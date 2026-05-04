@@ -1,0 +1,87 @@
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #0a0a0a;
+color: white;
+text-align: center;
+}
+
+/* HERO */
+.hero {
+height: 100vh;
+padding-top: 150px;
+background: linear-gradient(to bottom, black, purple);
+}
+
+.hero h1 {
+font-size: 50px;
+}
+
+.hero p {
+font-size: 20px;
+}
+
+button {
+padding: 12px 25px;
+font-size: 16px;
+background: cyan;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+}
+
+button {
+background: purple;
+color: white;
+}
+
+/* POWERS */
+.powers {
+padding: 50px 20px;
+}
+
+.grid {
+display: grid;
+grid-template-columns: repeat(2, 200px);
+justify-content: center;
+gap: 20px;
+}
+
+.card {
+background: #1a1a1a;
+padding: 20px;
+border-radius: 10px;
+transition: 0.3s;
+}
+
+.card {
+transform: scale(1.1);
+background: purple;
+}
+
+/* INVENTORY */
+.inventory {
+padding: 50px 20px;
+}
+
+.gallery {
+display: flex;
+justify-content: center;
+gap: 15px;
+}
+
+.gallery img {
+width: 150px;
+border-radius: 10px;
+transition: 0.3s;
+}
+
+.gallery img {
+transform: scale(1.1);
+}
+
+/* FOOTER */
+footer {
+padding: 20px;
+background: black;
+}
